@@ -1,0 +1,14 @@
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.deps.json
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.runtimeconfig.json
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.dll
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/bin/Debug/net10.0/HelloWorld.pdb
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.AssemblyInfo.cs
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.dll
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/refint/HelloWorld.dll
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.pdb
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/HelloWorld.genruntimeconfig.cache
+/Users/briungreene/Desktop/repos/HelloWorld/HelloWorld/obj/Debug/net10.0/ref/HelloWorld.dll
